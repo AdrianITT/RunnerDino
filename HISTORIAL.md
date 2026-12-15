@@ -2,6 +2,19 @@
 
 Entradas de la más reciente a la más antigua. Formato: fecha · qué cambió · por qué.
 
+## 2026-12-14 — Repositorio propio en GitHub
+
+Hasta hoy no había respaldo: el único git tenía la raíz en `D:\` (el disco entero) y
+sin commits. Creado `.git` en la carpeta del proyecto (el de `D:\` lo verá como un repo
+anidado, no estorba) y subido a https://github.com/AdrianITT/RunnerDino, rama `main`.
+- `.gitignore` de Unity: fuera Library, Temp, Logs, UserSettings, Builds (APK de 73 MB),
+  archivos de Visual Studio, `.utmp/` y `.claude/settings.local.json`.
+- Primer commit: 587 archivos (Assets ~82 MB, ninguno pasa de 20 MB). Revisado antes de
+  subir que no hubiera claves: solo campos vacíos de ProjectSettings.
+- Entran las skills del proyecto (`.claude/skills`) y la bitácora.
+- **Ya se puede borrar `RunnerSetup.cs` y `_Recovery` con red**: si algo sale mal, se
+  recupera del historial.
+
 ## 2026-12-02 — Obstáculos de andamio como sustituciones, y el dino guía del tutorial
 
 **Sustituciones, no tipos nuevos.** Ya había 11 tipos (por encima del tope de ~8) y 33

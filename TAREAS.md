@@ -358,7 +358,7 @@ no aguanta y hay que rehacerlos.
       - **OmniRoute**: no es una herramienta, es una **pasarela de inferencia**: redirige
         `ANTHROPIC_BASE_URL` a un gateway local que reparte a ~375 proveedores. Las
         conversaciones y el código del proyecto pasarían por terceros. Decisión aparte.
-- [ ] Mover el repo git a la carpeta del proyecto y añadir `.gitignore` de Unity
+- [x] **Repo propio** (2026-12-14): `.git` en la carpeta del proyecto, `.gitignore` de Unity, subido a https://github.com/AdrianITT/RunnerDino (rama `main`).
 - [ ] Borrar `Assets/_Recovery/0.unity` si ya no se necesita
 - [ ] **`Assets/Editor/RunnerSetup.cs` es peligroso**: es el montaje inicial del proyecto
       (menú *RunnerDino > Configurar escena*). Ejecutarlo HOY reharía el catálogo con 3
