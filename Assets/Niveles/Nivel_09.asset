@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de4e6e0fa7db15e4db345b9d6b991c12, type: 3}
+  m_Name: Nivel_09
+  m_EditorClassIdentifier: Assembly-CSharp::NivelData
+  numero: 9
+  titulo: "La gr\xFAa"
+  distanciaMeta: 550
+  velocidadInicial: 7
+  velocidadMaxima: 11
+  segundosPorSubida: 1
+  subidaVelocidad: 0.2
+  respiroMin: 1
+  respiroMax: 1.6
+  dificultadMin: 2
+  dificultadMax: 4
+  aguanteMultiplicador: 1.58
+  margenRapido: 1.0140862
+  barraEstrella: 0.41758606
+  historia: "Justo cuando abres la puerta, la gr\xFAa levanta el ba\xF1o entero y
+    se lo lleva."
+  imagenHistoria: {fileID: 21300000, guid: c914dfa5ee0f99546b3b85980217fd6f, type: 3}
+  piso: {fileID: 21300000, guid: a46ea0bbec046a54aaa8d630af5301d9, type: 3}
+  tintePiso: {r: 1, g: 1, b: 1, a: 1}
+  fondo: {fileID: 21300000, guid: a8c4af977e2f7f145b0b7e426dd05339, type: 3}
+  tinteFondo: {r: 1, g: 1, b: 1, a: 1}
+  alturaFondo: -2.62
+  escalaFondo: 1.299584
+  cielo: {r: 0, g: 0, b: 0, a: 0}
+  metroGrua: 275
+  pisoTrasGrua: {fileID: 21300000, guid: a46ea0bbec046a54aaa8d630af5301d9, type: 3}
+  tintePisoTrasGrua: {r: 1, g: 1, b: 1, a: 1}
+  fondoTrasGrua: {fileID: 21300000, guid: 37d4d4d0da1598848b61821b327cbc07, type: 3}
+  tinteFondoTrasGrua: {r: 1, g: 1, b: 1, a: 1}
+  alturaFondoTrasGrua: -2.62
+  cieloTrasGrua: {r: 0, g: 0, b: 0, a: 0}
+  sustituciones:
+  - original: {fileID: 1551421050611840106, guid: d54bec3a32ab4934ba9f2f2c7544e28c, type: 3}
+    reemplazo: {fileID: 1551421050611840106, guid: a07678f9c007bb743b3971fc6c1be614, type: 3}
+  - original: {fileID: 1551421050611840106, guid: 65eb52d016ec9cf47a3f68bb8943aeb6, type: 3}
+    reemplazo: {fileID: 1551421050611840106, guid: 5bd08eac2fc03814982a09615a875a26, type: 3}
+  - original: {fileID: 7507458742330459437, guid: a2909efe2994ccd43a138a0c8a5c0904, type: 3}
+    reemplazo: {fileID: 7507458742330459437, guid: 9e8bf8a4e56cd494abcc1790b35ab346, type: 3}
+  roster:
+  - {fileID: 1551421050611840106, guid: d54bec3a32ab4934ba9f2f2c7544e28c, type: 3}
+  - {fileID: 1551421050611840106, guid: 65eb52d016ec9cf47a3f68bb8943aeb6, type: 3}
+  - {fileID: 1551421050611840106, guid: 3ba326c24d0c9af45bfafe5248630b34, type: 3}
+  - {fileID: 1551421050611840106, guid: 421cec4ce1e337f4cb998451cee3d17f, type: 3}
+  - {fileID: 1551421050611840106, guid: 3cd3313b7b8d0de44870ff8b526ccb6a, type: 3}
+  - {fileID: 1551421050611840106, guid: c52b15c26ac831044b21ab8ad23bd3a1, type: 3}
+  - {fileID: 1551421050611840106, guid: 105036424ff35274dbe69422e89372eb, type: 3}
+  - {fileID: 1551421050611840106, guid: 2bddd21cd195ea8469b39cb79ffbbad7, type: 3}
+  - {fileID: 7507458742330459437, guid: a2909efe2994ccd43a138a0c8a5c0904, type: 3}
+  - {fileID: 2818361074589949779, guid: 1a245976094161c4f8ee71c2b3eeaaed, type: 3}
+  infinito: 0
+  metrosRampa: 1500
+  dificultadMinFinal: 4
+  dificultadMaxFinal: 5
+  respiroMinFinal: 0.85
+  respiroMaxFinal: 1.3

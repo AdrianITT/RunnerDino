@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de4e6e0fa7db15e4db345b9d6b991c12, type: 3}
+  m_Name: Nivel_11
+  m_EditorClassIdentifier: Assembly-CSharp::NivelData
+  numero: 11
+  titulo: "Inspecci\xF3n"
+  distanciaMeta: 600
+  velocidadInicial: 7
+  velocidadMaxima: 11
+  segundosPorSubida: 1
+  subidaVelocidad: 0.2
+  respiroMin: 0.95
+  respiroMax: 1.5
+  dificultadMin: 2
+  dificultadMax: 5
+  aguanteMultiplicador: 1.54
+  margenRapido: 1.013159
+  barraEstrella: 0.58466995
+  historia: "Un inspector con portapapeles est\xE1 midiendo el ba\xF1o por dentro.
+    Va para largo."
+  imagenHistoria: {fileID: 21300000, guid: eb741eb70b7ad4540b4f3923d5c3c26c, type: 3}
+  roster: []
+  infinito: 0
+  metrosRampa: 1500
+  dificultadMinFinal: 4
+  dificultadMaxFinal: 5
+  respiroMinFinal: 0.85
+  respiroMaxFinal: 1.3

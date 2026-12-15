@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de4e6e0fa7db15e4db345b9d6b991c12, type: 3}
+  m_Name: Nivel_13
+  m_EditorClassIdentifier: Assembly-CSharp::NivelData
+  numero: 13
+  titulo: "Demolici\xF3n"
+  distanciaMeta: 650
+  velocidadInicial: 7.5
+  velocidadMaxima: 11
+  segundosPorSubida: 1
+  subidaVelocidad: 0.2
+  respiroMin: 0.9
+  respiroMax: 1.4
+  dificultadMin: 3
+  dificultadMax: 5
+  aguanteMultiplicador: 1.62
+  margenRapido: 1.0070592
+  barraEstrella: 0.45556486
+  historia: "El ba\xF1o tiene una X pintada. Detr\xE1s, una bola de demolici\xF3n
+    balance\xE1ndose."
+  imagenHistoria: {fileID: 21300000, guid: b63eb7dec6365854ebc8257f03b587f6, type: 3}
+  roster: []
+  infinito: 0
+  metrosRampa: 1500
+  dificultadMinFinal: 4
+  dificultadMaxFinal: 5
+  respiroMinFinal: 0.85
+  respiroMaxFinal: 1.3

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59b4b4672a1dc0d438a9e84fc0560d77, type: 3}
+  m_Name: Patron_07
+  m_EditorClassIdentifier: Assembly-CSharp::PatronData
+  titulo: Charco y bloque
+  dificultad: 2
+  entradas:
+  - prefab: {fileID: 1551421050611840106, guid: 421cec4ce1e337f4cb998451cee3d17f, type: 3}
+    offsetX: 0
+  - prefab: {fileID: 1551421050611840106, guid: d54bec3a32ab4934ba9f2f2c7544e28c, type: 3}
+    offsetX: 7

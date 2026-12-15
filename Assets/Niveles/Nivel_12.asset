@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de4e6e0fa7db15e4db345b9d6b991c12, type: 3}
+  m_Name: Nivel_12
+  m_EditorClassIdentifier: Assembly-CSharp::NivelData
+  numero: 12
+  titulo: "Inauguraci\xF3n"
+  distanciaMeta: 600
+  velocidadInicial: 7.5
+  velocidadMaxima: 11
+  segundosPorSubida: 1
+  subidaVelocidad: 0.2
+  respiroMin: 0.9
+  respiroMax: 1.45
+  dificultadMin: 2
+  dificultadMax: 5
+  aguanteMultiplicador: 1.62
+  margenRapido: 1.0138828
+  barraEstrella: 0.53846323
+  historia: "Cinta roja, alcalde, banda de m\xFAsica. Nadie entra hasta que corten
+    la cinta."
+  imagenHistoria: {fileID: 21300000, guid: 7be0cf199aa3a57469536a026f937f15, type: 3}
+  roster: []
+  infinito: 0
+  metrosRampa: 1500
+  dificultadMinFinal: 4
+  dificultadMaxFinal: 5
+  respiroMinFinal: 0.85
+  respiroMaxFinal: 1.3

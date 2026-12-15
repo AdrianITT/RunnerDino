@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de4e6e0fa7db15e4db345b9d6b991c12, type: 3}
+  m_Name: Nivel_Infinito
+  m_EditorClassIdentifier: Assembly-CSharp::NivelData
+  numero: 0
+  titulo: Infinito
+  distanciaMeta: 99999
+  velocidadInicial: 6
+  velocidadMaxima: 11
+  segundosPorSubida: 1
+  subidaVelocidad: 0.2
+  respiroMin: 1.3
+  respiroMax: 2.1
+  dificultadMin: 1
+  dificultadMax: 2
+  aguanteMultiplicador: 0
+  margenTresEstrellas: 0.95
+  margenDosEstrellas: 1
+  historia: 
+  imagenHistoria: {fileID: 0}
+  roster:
+  - {fileID: 1551421050611840106, guid: d54bec3a32ab4934ba9f2f2c7544e28c, type: 3}
+  - {fileID: 1551421050611840106, guid: 65eb52d016ec9cf47a3f68bb8943aeb6, type: 3}
+  - {fileID: 1551421050611840106, guid: 3ba326c24d0c9af45bfafe5248630b34, type: 3}
+  - {fileID: 7507458742330459437, guid: a2909efe2994ccd43a138a0c8a5c0904, type: 3}
+  - {fileID: 1551421050611840106, guid: 421cec4ce1e337f4cb998451cee3d17f, type: 3}
+  - {fileID: 1551421050611840106, guid: 2bddd21cd195ea8469b39cb79ffbbad7, type: 3}
+  - {fileID: 1551421050611840106, guid: 3cd3313b7b8d0de44870ff8b526ccb6a, type: 3}
+  - {fileID: 1551421050611840106, guid: c52b15c26ac831044b21ab8ad23bd3a1, type: 3}
+  - {fileID: 2818361074589949779, guid: 1a245976094161c4f8ee71c2b3eeaaed, type: 3}
+  - {fileID: 3368454751799961853, guid: 5d1c1ef6d8dca3042bd093d5308b635d, type: 3}
+  infinito: 1
+  metrosRampa: 1500
+  dificultadMinFinal: 4
+  dificultadMaxFinal: 5
+  respiroMinFinal: 0.85
+  respiroMaxFinal: 1.3
